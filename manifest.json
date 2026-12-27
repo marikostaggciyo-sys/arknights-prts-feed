@@ -1,17 +1,17 @@
 {
   "payload": {
     "schema": 1,
-    "version": "2.0.1",
-    "build": 201,
-    "published_at": "2026-12-27T16:43:25Z",
+    "version": "2.1.0",
+    "build": 210,
+    "published_at": "2026-12-27T16:59:28Z",
     "feed_base_url": "https://marikostaggciyo-sys.github.io/arknights-prts-feed",
-    "changelog": "v2.0.1 手机端 Android 14/15 与 ColorOS 专项稳定性修复（电脑版 v2.0.0 热更新模板通用）：\n1. 修复 Android 14/15 下因 START_STICKY / 录屏旋转重建 VirtualDisplay 触发 SecurityException 导致无障碍显示「此服务出现故障」的问题；\n2. 完整对齐 FGA 前台服务架构（mediaProjection|specialUse + START_NOT_STICKY + 原地 resize/setSurface + MediaProjectionConfig 默认整屏）；\n3. 无障碍服务轻量化解耦 + 主控台三态检测（✓ 已连接 / ✕ 服务故障点我修复 / ! 未开启）；\n4. 新增 OPPO/一加/小米/vivo 一键「应用信息/自启动」「忽略电池优化」「故障修复向导」与崩溃诊断复制横幅；\n5. APK 内 classes.dex 改为非压缩 4 字节对齐打包，双端共用 RSA-2048 签名云端更新源。",
+    "changelog": "v2.1.0 双端跨设备全分辨率大更新（PC 通用兼容 + Android 14/15 & ColorOS 稳定版）：\n1. 【电脑版】新增 2D 边角锚定（TOP/BOTTOM/LEFT/RIGHT），完美兼容 16:10 笔记本（1920×1200 / 2560×1600）、3:2、1080p、2K 等任意陌生电脑分辨率；\n2. 【电脑版】新增结算/编队/关卡准备全链路 OCR 兜底与代理指挥颜色自检，不再受不同干员皮肤、HDR 或「代理指挥/代理指挥+」差异影响；\n3. 【电脑版】新增中性关卡卡片对比度增强 OCR + 关卡序号智能方向拖图与相邻中点定位，彻底解决第一章找不到 1-7 左右乱晃问题；\n4. 【双端通用】结算关闭点击坐标由底部掉落物行 (640,650) 移至右上角绝对安全空白区 (1140,120)，绝不误点掉落战利品；\n5. 【手机版】修复 Android 14/15 无障碍「此服务出现故障」与云端 stage_catalog.json 校验问题，内置 ColorOS 自启动/保活向导。",
     "hot_assets": [
       {
         "name": "stage_catalog.json",
         "kind": "stage_catalog",
         "url": "https://marikostaggciyo-sys.github.io/arknights-prts-feed/stage_catalog.json",
-        "sha256": "8dab588e4f8b1f2ef31c969bbfeddd09a69b9ab1d35e32171f89c1a4c097492a"
+        "sha256": "db3a6fcea75ed51bcc9e0815d1ce221ab8b28c9110ff4585925ff50295bef3a9"
       },
       {
         "name": "auto_deploy_on.png",
@@ -64,16 +64,16 @@
     ],
     "exe_update": {
       "filename": "ArknightsPRTS.exe",
-      "download_url": "https://github.com/marikostaggciyo-sys/arknights-prts-feed/releases/download/v2.0.0/ArknightsPRTS.exe",
-      "sha256": "7093e08619518c06a3061e83e21ead39b2fd85eb05f76429d5dfa3b6201d8dac",
-      "size_bytes": 120022619
+      "download_url": "https://github.com/marikostaggciyo-sys/arknights-prts-feed/releases/download/v2.1.0/ArknightsPRTS.exe",
+      "sha256": "e84adfccb321053d4095e0b329a56b7871241f576de48c3b51988b27a6cf60b0",
+      "size_bytes": 120030638
     },
     "apk_update": {
-      "filename": "ArknightsPRTS-Mobile-v2.0.1.apk",
-      "download_url": "https://github.com/marikostaggciyo-sys/arknights-prts-feed/releases/download/v2.0.1/ArknightsPRTS-Mobile-v2.0.1.apk",
-      "sha256": "abe4ffb7f33409909ebdb47318371300d1d7adb2e2c943e671dce60d493526d9",
+      "filename": "ArknightsPRTS-Mobile-v2.1.0.apk",
+      "download_url": "https://github.com/marikostaggciyo-sys/arknights-prts-feed/releases/download/v2.1.0/ArknightsPRTS-Mobile-v2.1.0.apk",
+      "sha256": "aeef6f6f1761d3b84c1b3488661fb591a8cd65fb32981f1fde3c45e1ac0f20bf",
       "size_bytes": 288305
     }
   },
-  "signature": "E8YsIt1nM23isdv4XbV4VUhhw/uLMXpfvf95NPRfcwrCwl2HwTRR/+TgMKP82727PLqNNqT7AN3+rmIq1xeIxBNJfwUM5gmqt8ArCfjYVPQx+o/hqfBqu95yT6JibyO1Iru+ckkmdINEUC24AgsWH9RI3jj80kG8ejJYP3qm6MAhbB8GkKC1GU3Wa/DEHDtb9qB9UjFsMk6pA6Ul/1rTbcreILZGuH2n7iY1uL3B4swO7eD0xujZJ27T8OPi7yOG2KmrZnRY2o0zjK15+/Cl7yJGFQq7MOsK6csf1nXyFld62Zps3cTceJON+8FyAUZcIBzn+TARawBOcZEclj54ZQ=="
+  "signature": "WHpESIbXRM9xDFfdC8YSZmazuGyUPgW8l0ULLtcIAKYHMuJJWnmg+LcBQUl9rBT1kXmk5SL2gnwpeK+471FN44OQMcLPhp2RTEBHDqkZnv8i80gWCrdHwtFRg/3RLMbYeJhmVFAvDu1vwcqw4wtY6zvCGRNeTtEIi0CZ5a+k/9qis2ibG3XjIGw6diyKJjQJoESdggS5MyyQW/jtcL36t1sGMt6bHKO0dXub9ZrIaTnb842MPzoPcR1b/pKX131w2so8T53+3xS3zFmgPAMQeQAsoLqf9WU/4ChaNzvCLenLDqusSOURSCLwiV6+ImdH6tmG689ex5PGYZ5U79U1pQ=="
 }
