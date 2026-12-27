@@ -1,0 +1,240 @@
+[
+  {
+    "code": "LAST_STAGE",
+    "display_name": "前往上一次作战（支持任意活动关/主线）",
+    "category": "last_stage",
+    "sanity_cost": 18,
+    "node_keywords": [],
+    "chapter_keywords": [],
+    "arc_keywords": [],
+    "open_hint": "从登录/主页直达上次所刷关卡"
+  },
+  {
+    "code": "1-7",
+    "display_name": "1-7 · 暴君（固源岩 / 6理智）",
+    "category": "main_story",
+    "sanity_cost": 6,
+    "node_keywords": [
+      "1-7",
+      "暴君"
+    ],
+    "chapter_keywords": [
+      "01",
+      "黑暗时代",
+      "上",
+      "EP01"
+    ],
+    "arc_keywords": [
+      "觉醒"
+    ],
+    "open_hint": "每日开放"
+  },
+  {
+    "code": "CE-6",
+    "display_name": "CE-6 · 货物运送（龙门币 / 36理智）",
+    "category": "resource",
+    "sanity_cost": 36,
+    "node_keywords": [
+      "CE-6"
+    ],
+    "chapter_keywords": [
+      "货物运送"
+    ],
+    "arc_keywords": [],
+    "open_hint": "周二/四/六/日开放"
+  },
+  {
+    "code": "LS-6",
+    "display_name": "LS-6 · 战术演习（经验书 / 36理智）",
+    "category": "resource",
+    "sanity_cost": 36,
+    "node_keywords": [
+      "LS-6"
+    ],
+    "chapter_keywords": [
+      "战术演习"
+    ],
+    "arc_keywords": [],
+    "open_hint": "每日开放"
+  },
+  {
+    "code": "AP-5",
+    "display_name": "AP-5 · 粉碎防御（红票 / 30理智）",
+    "category": "resource",
+    "sanity_cost": 30,
+    "node_keywords": [
+      "AP-5"
+    ],
+    "chapter_keywords": [
+      "粉碎防御"
+    ],
+    "arc_keywords": [],
+    "open_hint": "周一/四/六/日开放"
+  },
+  {
+    "code": "CA-5",
+    "display_name": "CA-5 · 空中威胁（技能书 / 30理智）",
+    "category": "resource",
+    "sanity_cost": 30,
+    "node_keywords": [
+      "CA-5"
+    ],
+    "chapter_keywords": [
+      "空中威胁"
+    ],
+    "arc_keywords": [],
+    "open_hint": "周二/三/五/日开放"
+  },
+  {
+    "code": "SK-5",
+    "display_name": "SK-5 · 资源保障（碳素 / 30理智）",
+    "category": "resource",
+    "sanity_cost": 30,
+    "node_keywords": [
+      "SK-5"
+    ],
+    "chapter_keywords": [
+      "资源保障"
+    ],
+    "arc_keywords": [],
+    "open_hint": "周一/三/五/六开放"
+  },
+  {
+    "code": "PR-A-2",
+    "display_name": "PR-A-2 · 固若金汤（重装/医疗芯片组 / 36理智）",
+    "category": "chip",
+    "sanity_cost": 36,
+    "node_keywords": [
+      "PR-A-2"
+    ],
+    "chapter_keywords": [
+      "固若金汤"
+    ],
+    "arc_keywords": [],
+    "open_hint": "周一/四/五/日开放"
+  },
+  {
+    "code": "PR-B-2",
+    "display_name": "PR-B-2 · 摧枯拉朽（狙击/术师芯片组 / 36理智）",
+    "category": "chip",
+    "sanity_cost": 36,
+    "node_keywords": [
+      "PR-B-2"
+    ],
+    "chapter_keywords": [
+      "摧枯拉朽"
+    ],
+    "arc_keywords": [],
+    "open_hint": "周一/二/五/六开放"
+  },
+  {
+    "code": "PR-C-2",
+    "display_name": "PR-C-2 · 势不可挡（先锋/辅助芯片组 / 36理智）",
+    "category": "chip",
+    "sanity_cost": 36,
+    "node_keywords": [
+      "PR-C-2"
+    ],
+    "chapter_keywords": [
+      "势不可挡"
+    ],
+    "arc_keywords": [],
+    "open_hint": "周三/四/六/日开放"
+  },
+  {
+    "code": "PR-D-2",
+    "display_name": "PR-D-2 · 身先士卒（近卫/特种芯片组 / 36理智）",
+    "category": "chip",
+    "sanity_cost": 36,
+    "node_keywords": [
+      "PR-D-2"
+    ],
+    "chapter_keywords": [
+      "身先士卒"
+    ],
+    "arc_keywords": [],
+    "open_hint": "周二/三/六/日开放"
+  },
+  {
+    "code": "4-6",
+    "display_name": "4-6 · 主线（固源岩组 / 18理智）",
+    "category": "main_story",
+    "sanity_cost": 18,
+    "node_keywords": [
+      "4-6"
+    ],
+    "chapter_keywords": [
+      "04",
+      "急性衰竭",
+      "EP04"
+    ],
+    "arc_keywords": [
+      "幻灭"
+    ],
+    "open_hint": "每日开放"
+  },
+  {
+    "code": "6-5",
+    "display_name": "6-5 · 主线（聚酸酯组 / 18理智）",
+    "category": "main_story",
+    "sanity_cost": 18,
+    "node_keywords": [
+      "6-5"
+    ],
+    "chapter_keywords": [
+      "06",
+      "局部坏死",
+      "EP06"
+    ],
+    "arc_keywords": [
+      "幻灭"
+    ],
+    "open_hint": "每日开放"
+  },
+  {
+    "code": "9-10",
+    "display_name": "9-10 · 主线（化合切削液 / 18理智）",
+    "category": "main_story",
+    "sanity_cost": 18,
+    "node_keywords": [
+      "9-10"
+    ],
+    "chapter_keywords": [
+      "09",
+      "风暴瞭望",
+      "EP09"
+    ],
+    "arc_keywords": [
+      "残阳"
+    ],
+    "open_hint": "每日开放"
+  },
+  {
+    "code": "12-17",
+    "display_name": "12-17 · 主线（固源岩组 / 21理智）",
+    "category": "main_story",
+    "sanity_cost": 21,
+    "node_keywords": [
+      "12-17"
+    ],
+    "chapter_keywords": [
+      "12",
+      "惊霆无声",
+      "EP12"
+    ],
+    "arc_keywords": [
+      "残阳"
+    ],
+    "open_hint": "每日开放"
+  },
+  {
+    "code": "CURRENT",
+    "display_name": "当前已打开的关卡（跳过导航直接开刷）",
+    "category": "current",
+    "sanity_cost": 18,
+    "node_keywords": [],
+    "chapter_keywords": [],
+    "arc_keywords": [],
+    "open_hint": "直接识别当前所在关卡"
+  }
+]

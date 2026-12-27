@@ -1,0 +1,73 @@
+{
+  "payload": {
+    "schema": 1,
+    "version": "2.0.0",
+    "build": 200,
+    "published_at": "2026-12-27T16:04:53Z",
+    "feed_base_url": "https://marikostaggciyo-sys.github.io/arknights-prts-feed",
+    "changelog": "v2.0.0 正式版发布：\n1. 支持从登录界面 / 公告弹窗 / 罗德岛主页全自动导航至任意指定关卡（1-7、CE-6、LS-6、AP-5、CA-5、SK-5、芯片本及上次作战）；\n2. 内置 Windows 原生高速中文 OCR + 2560×1440 实机校准模板 + 1~10倍连战；\n3. 默认清完当前体力自动安全停止（不吃药、不碎石）；\n4. 接入 GitHub Pages + Releases RSA-2048 签名云端更新（支持模板秒级热更新与 .exe 整包自动升级）。",
+    "hot_assets": [
+      {
+        "name": "stage_catalog.json",
+        "kind": "stage_catalog",
+        "url": "https://marikostaggciyo-sys.github.io/arknights-prts-feed/stage_catalog.json",
+        "sha256": "462ec86e0a4eaef099f2f30b28780f6b4420859d3311b0dcd0b611fb33265451"
+      },
+      {
+        "name": "auto_deploy_on.png",
+        "kind": "template",
+        "url": "https://marikostaggciyo-sys.github.io/arknights-prts-feed/templates/auto_deploy_on.png",
+        "sha256": "2801277250b8a9c3246c5a259250a5829a0f6250d83ee98a9fadfa4541ace096"
+      },
+      {
+        "name": "battle_2x.png",
+        "kind": "template",
+        "url": "https://marikostaggciyo-sys.github.io/arknights-prts-feed/templates/battle_2x.png",
+        "sha256": "850b4359004342600009e4d00bab3eb9a65b13658f4455bc8c6e7c8dfadb09ce"
+      },
+      {
+        "name": "battle_pause.png",
+        "kind": "template",
+        "url": "https://marikostaggciyo-sys.github.io/arknights-prts-feed/templates/battle_pause.png",
+        "sha256": "f97333923b17fff5e562b570bea24cbb5e055d3601233f5a16946cc4b9a5cd5f"
+      },
+      {
+        "name": "chain_10x.png",
+        "kind": "template",
+        "url": "https://marikostaggciyo-sys.github.io/arknights-prts-feed/templates/chain_10x.png",
+        "sha256": "222a3e4555620bdc1c53aa15b2b9c73a98b8e032b9274512c8c520b1b2172b12"
+      },
+      {
+        "name": "chain_btn.png",
+        "kind": "template",
+        "url": "https://marikostaggciyo-sys.github.io/arknights-prts-feed/templates/chain_btn.png",
+        "sha256": "622ae12d0c9c290b419ac0a09e43116fc46fac03bc9dfdc64837d243de6ae177"
+      },
+      {
+        "name": "settlement_done.png",
+        "kind": "template",
+        "url": "https://marikostaggciyo-sys.github.io/arknights-prts-feed/templates/settlement_done.png",
+        "sha256": "d4f139760dfc165022d8bf731182c97fa807f685fbe6dd8b26655acfc55ef73d"
+      },
+      {
+        "name": "start_squad_red.png",
+        "kind": "template",
+        "url": "https://marikostaggciyo-sys.github.io/arknights-prts-feed/templates/start_squad_red.png",
+        "sha256": "49c26828a290cc6e17864db801c6e923514a71529049ecfdb194c375f4eed53c"
+      },
+      {
+        "name": "start_stage_blue.png",
+        "kind": "template",
+        "url": "https://marikostaggciyo-sys.github.io/arknights-prts-feed/templates/start_stage_blue.png",
+        "sha256": "7dd2e41d3f46caf3b6624f8d34c9c166660e226e94d71d4c56dbe3b8a1d8d94f"
+      }
+    ],
+    "exe_update": {
+      "filename": "ArknightsPRTS.exe",
+      "download_url": "https://github.com/marikostaggciyo-sys/arknights-prts-feed/releases/download/v2.0.0/ArknightsPRTS.exe",
+      "sha256": "1fa2a97842b61de83256b258d1504334ca9710edf9c35136e138d1997695d3a2",
+      "size_bytes": 120020510
+    }
+  },
+  "signature": "BHz/owZkfi1Y61qHRPWXs/8q5iZps4mShdmMRdgoW99x2/Xd/XMy0XlOl8kMw6WLoyByWIlvzk//+2xdlm0bNTc2pj2PaXH8qp1hS+H4vbJnC2Y7S7C+6fUHJCZIbk1YMuxnUOQLEoKHi4+nSYANGRhSc3cR0CvGmeY+hLKXONaezMj6Lxhi9KARxoYojlHygBnC33sCY876ISWP35F3Pr3cxmW9iMEWBAy7jMUlljPOpg2b3PfgplK0/cR7hI8gfHFPKeT2hVUzB3VMyY3+LSEHAP775YGsjq8WeNFDgpfUFC0WEkvpxN+WbsDAK1Qqwy/FO5dg9vXZ97wgCpwsgA=="
+}
