@@ -2,30 +2,42 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <title>明日方舟 PRTS 自动清体力 · 云端更新源</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>明日方舟 PRTS · 黍 · 云端更新站</title>
+  <link rel="icon" href="./app_icon.png">
   <style>
-    body { font-family: "Microsoft YaHei UI", sans-serif; background: #F3F6FA; color: #0F172A; margin: 0; padding: 40px 20px; }
-    .card { max-width: 720px; margin: 0 auto; background: #FFF; border: 1px solid #DCE4EE; border-top: 4px solid #0284C7; border-radius: 12px; padding: 28px 32px; box-shadow: 0 4px 16px rgba(15,23,42,.05); }
-    h1 { margin: 0 0 8px; font-size: 22px; }
-    .badge { display: inline-block; background: #E0F2FE; color: #0369A1; border: 1px solid #7DD3FC; border-radius: 99px; padding: 3px 12px; font-size: 13px; font-weight: 700; }
-    pre { background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 8px; padding: 14px; white-space: pre-wrap; line-height: 1.6; }
-    a.btn { display: inline-block; margin-top: 12px; background: #0284C7; color: #FFF; text-decoration: none; padding: 10px 18px; border-radius: 8px; font-weight: 700; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Microsoft YaHei UI", sans-serif; background: #F5F5F7; color: #1D1D1F; margin: 0; padding: 48px 20px; -webkit-font-smoothing: antialiased; }
+    .card { max-width: 720px; margin: 0 auto; background: #FFF; border: 1px solid #E5E5EA; border-radius: 22px; padding: 32px 34px; box-shadow: 0 10px 30px rgba(0,0,0,.04); }
+    .hero { display: flex; align-items: center; gap: 18px; margin-bottom: 18px; }
+    .hero img { width: 68px; height: 68px; border-radius: 16px; }
+    h1 { margin: 0 0 6px; font-size: 24px; letter-spacing: -0.02em; }
+    .badge { display: inline-block; background: #EAFBF0; color: #1E8E3E; border-radius: 99px; padding: 4px 12px; font-size: 12px; font-weight: 600; }
+    p { color: #6E6E73; line-height: 1.6; }
+    pre { background: #F5F5F7; border-radius: 14px; padding: 16px 18px; white-space: pre-wrap; line-height: 1.65; color: #1D1D1F; font-family: inherit; font-size: 13.5px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+    a.btn { display: inline-block; background: #007AFF; color: #FFF; text-decoration: none; padding: 11px 20px; border-radius: 99px; font-weight: 600; font-size: 14px; }
+    a.btn.secondary { background: #F2F2F7; color: #1D1D1F; }
   </style>
 </head>
 <body>
   <div class="card">
-    <h1>明日方舟自动刷理智 · PRTS 云端更新站</h1>
-    <span class="badge">最新版本 v2.1.0 (Build 210) · RSA-2048 已签名</span>
-    <p>本站点为 <code>ArknightsPRTS.exe</code> 提供基于 RSA-2048 验签与 SHA-256 校验的云端热更新与整包升级服务。</p>
-    <pre>v2.1.0 双端跨设备全分辨率大更新（PC 通用兼容 + Android 14/15 & ColorOS 稳定版）：
-1. 【电脑版】新增 2D 边角锚定（TOP/BOTTOM/LEFT/RIGHT），完美兼容 16:10 笔记本（1920×1200 / 2560×1600）、3:2、1080p、2K 等任意陌生电脑分辨率；
-2. 【电脑版】新增结算/编队/关卡准备全链路 OCR 兜底与代理指挥颜色自检，不再受不同干员皮肤、HDR 或「代理指挥/代理指挥+」差异影响；
-3. 【电脑版】新增中性关卡卡片对比度增强 OCR + 关卡序号智能方向拖图与相邻中点定位，彻底解决第一章找不到 1-7 左右乱晃问题；
-4. 【双端通用】结算关闭点击坐标由底部掉落物行 (640,650) 移至右上角绝对安全空白区 (1140,120)，绝不误点掉落战利品；
-5. 【手机版】修复 Android 14/15 无障碍「此服务出现故障」与云端 stage_catalog.json 校验问题，内置 ColorOS 自启动/保活向导。</pre>
-    <p>热更新资产数：9 项 | 清单地址：<a href="./manifest.json">manifest.json</a></p>
-    <a class="btn" href="https://github.com/marikostaggciyo-sys/arknights-prts-feed/releases/download/v2.1.0/ArknightsPRTS-Mobile-v2.1.0.apk">下载最新安卓免 Root 版 v2.1.0 (APK)</a>
-    <a class="btn" style="background:#0F172A;margin-left:8px;" href="https://github.com/marikostaggciyo-sys/arknights-prts-feed/releases">查看全部 Windows / Android 发布版本</a>
+    <div class="hero">
+      <img src="./app_icon.png" alt="Shu Logo">
+      <div>
+        <h1>明日方舟 PRTS · 黍</h1>
+        <span class="badge">v2.2.0 (Build 220) · RSA-2048 已签名</span>
+      </div>
+    </div>
+    <p>为 Windows 电脑版 <code>ArknightsPRTS.exe</code> 与 Android 免 Root 手机版提供 RSA-2048 验签与 SHA-256 校验云端更新。</p>
+    <pre>v2.2.0 苹果风 UI 全面重塑 + 明日方舟·黍专属软件图标（双端同步发布）：
+1. 【全新图标】双端软件图标、任务栏、启动器与悬浮控制条统一换装《明日方舟》「黍」Apple Squircle 精致圆角图标；
+2. 【苹果风 UI】电脑版与安卓免 Root 版全面重构为 Apple macOS Sequoia / iOS 18 亮色设计语言（#F5F5F7/#F2F2F7 分组画布、纯白圆角卡片、原生苹果绿胶囊开关、Apple Blue 胶囊主按钮与磨砂悬浮胶囊）；
+3. 【全链路能力保留】继续完整支持 16:10 笔记本全分辨率兼容、增强 OCR 找 1-7、全链路 OCR 兜底、右上角结算防误点战利品与 Android 14/15 无障碍稳定保活。</pre>
+    <p>热更新资产数：9 项 · 清单：<a href="./manifest.json">manifest.json</a></p>
+    <div class="actions">
+      <a class="btn" href="https://github.com/marikostaggciyo-sys/arknights-prts-feed/releases/download/v2.2.0/ArknightsPRTS-Mobile-v2.2.0.apk">下载安卓免 Root 版 v2.2.0</a>
+      <a class="btn secondary" href="https://github.com/marikostaggciyo-sys/arknights-prts-feed/releases">查看全部 Windows / Android 发布版本</a>
+    </div>
   </div>
 </body>
 </html>

@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "2.1.0",
-    "build": 210,
-    "published_at": "2026-12-27T16:59:28Z",
+    "version": "2.2.0",
+    "build": 220,
+    "published_at": "2026-12-27T18:14:05Z",
     "feed_base_url": "https://marikostaggciyo-sys.github.io/arknights-prts-feed",
-    "changelog": "v2.1.0 双端跨设备全分辨率大更新（PC 通用兼容 + Android 14/15 & ColorOS 稳定版）：\n1. 【电脑版】新增 2D 边角锚定（TOP/BOTTOM/LEFT/RIGHT），完美兼容 16:10 笔记本（1920×1200 / 2560×1600）、3:2、1080p、2K 等任意陌生电脑分辨率；\n2. 【电脑版】新增结算/编队/关卡准备全链路 OCR 兜底与代理指挥颜色自检，不再受不同干员皮肤、HDR 或「代理指挥/代理指挥+」差异影响；\n3. 【电脑版】新增中性关卡卡片对比度增强 OCR + 关卡序号智能方向拖图与相邻中点定位，彻底解决第一章找不到 1-7 左右乱晃问题；\n4. 【双端通用】结算关闭点击坐标由底部掉落物行 (640,650) 移至右上角绝对安全空白区 (1140,120)，绝不误点掉落战利品；\n5. 【手机版】修复 Android 14/15 无障碍「此服务出现故障」与云端 stage_catalog.json 校验问题，内置 ColorOS 自启动/保活向导。",
+    "changelog": "v2.2.0 苹果风 UI 全面重塑 + 明日方舟·黍专属软件图标（双端同步发布）：\n1. 【全新图标】双端软件图标、任务栏、启动器与悬浮控制条统一换装《明日方舟》「黍」Apple Squircle 精致圆角图标；\n2. 【苹果风 UI】电脑版与安卓免 Root 版全面重构为 Apple macOS Sequoia / iOS 18 亮色设计语言（#F5F5F7/#F2F2F7 分组画布、纯白圆角卡片、原生苹果绿胶囊开关、Apple Blue 胶囊主按钮与磨砂悬浮胶囊）；\n3. 【全链路能力保留】继续完整支持 16:10 笔记本全分辨率兼容、增强 OCR 找 1-7、全链路 OCR 兜底、右上角结算防误点战利品与 Android 14/15 无障碍稳定保活。",
     "hot_assets": [
       {
         "name": "stage_catalog.json",
@@ -64,16 +64,16 @@
     ],
     "exe_update": {
       "filename": "ArknightsPRTS.exe",
-      "download_url": "https://github.com/marikostaggciyo-sys/arknights-prts-feed/releases/download/v2.1.0/ArknightsPRTS.exe",
-      "sha256": "e84adfccb321053d4095e0b329a56b7871241f576de48c3b51988b27a6cf60b0",
-      "size_bytes": 120030638
+      "download_url": "https://github.com/marikostaggciyo-sys/arknights-prts-feed/releases/download/v2.2.0/ArknightsPRTS.exe",
+      "sha256": "3f301ae6a0bbac56931972c3fd409e4caa927aed12cae892f907a54f16e5869e",
+      "size_bytes": 120338046
     },
     "apk_update": {
-      "filename": "ArknightsPRTS-Mobile-v2.1.0.apk",
-      "download_url": "https://github.com/marikostaggciyo-sys/arknights-prts-feed/releases/download/v2.1.0/ArknightsPRTS-Mobile-v2.1.0.apk",
-      "sha256": "aeef6f6f1761d3b84c1b3488661fb591a8cd65fb32981f1fde3c45e1ac0f20bf",
-      "size_bytes": 288305
+      "filename": "ArknightsPRTS-Mobile-v2.2.0.apk",
+      "download_url": "https://github.com/marikostaggciyo-sys/arknights-prts-feed/releases/download/v2.2.0/ArknightsPRTS-Mobile-v2.2.0.apk",
+      "sha256": "f1cb747f80244222ebb336e9bfcd88757d8db55ad0a7ddffbd0cd3555cac0307",
+      "size_bytes": 357937
     }
   },
-  "signature": "WHpESIbXRM9xDFfdC8YSZmazuGyUPgW8l0ULLtcIAKYHMuJJWnmg+LcBQUl9rBT1kXmk5SL2gnwpeK+471FN44OQMcLPhp2RTEBHDqkZnv8i80gWCrdHwtFRg/3RLMbYeJhmVFAvDu1vwcqw4wtY6zvCGRNeTtEIi0CZ5a+k/9qis2ibG3XjIGw6diyKJjQJoESdggS5MyyQW/jtcL36t1sGMt6bHKO0dXub9ZrIaTnb842MPzoPcR1b/pKX131w2so8T53+3xS3zFmgPAMQeQAsoLqf9WU/4ChaNzvCLenLDqusSOURSCLwiV6+ImdH6tmG689ex5PGYZ5U79U1pQ=="
+  "signature": "OURW8+Q7cd/xEnBoKqtXNDHb1yJtxzzyLOCgmi+1JrPxl/Euid2BtTsJd6V6GXwrtkskO29Va4so5QEAgLfyxmGVhK2ngmXasfUHSdkCHl6jUBkRXT/zNBm8tMF7v+FSulNfgaSeip65Q+bM7XuP+9lHxgPjFrNItA5wxclNqAdoy3RF1wk0v1UaziXLeSM5wy6mPqwmpag4u25D4bBsn5O5Nwl2W0F0YeCkReFbwj6XyPcYkZLqs5gu0nTSs5wOWAQJCamiQ2q99l2CRlJ7mtqhz/qlshIKc3el3d8cy2fF20w6RMm/j+RTXNE68J41uN0moomYwi9OlW2tJdZwPg=="
 }
