@@ -15,15 +15,17 @@
 <body>
   <div class="card">
     <h1>明日方舟自动刷理智 · PRTS 云端更新站</h1>
-    <span class="badge">最新版本 v2.0.0 (Build 200) · RSA-2048 已签名</span>
+    <span class="badge">最新版本 v2.0.1 (Build 201) · RSA-2048 已签名</span>
     <p>本站点为 <code>ArknightsPRTS.exe</code> 提供基于 RSA-2048 验签与 SHA-256 校验的云端热更新与整包升级服务。</p>
-    <pre>v2.0.0 双端正式版发布（Windows PC + Android 免 Root 手机版）：
-1. 电脑版 ArknightsPRTS.exe：内置管理员 UAC 清单、Windows 原生高速中文 OCR 全链路自动导航（登录 → 公告 → 主页 → 终端 → 1-7 / CE-6 / LS-6 / 芯片 / 上次作战 / 自定义关卡）；
-2. 手机版 ArknightsPRTS-Mobile-v2.0.0.apk：仿 FGA 免 Root 无障碍点击 + MediaProjection 实时识图 + 亮色中文置顶悬浮条；
-3. 双端默认清完当前体力自动安全停止（不吃药、不碎石），支持 1~10 倍连战；
-4. 双端共用 GitHub Pages + Releases RSA-2048 签名云端更新（模板秒级热更新 + 整包升级）。</pre>
+    <pre>v2.0.1 手机端 Android 14/15 与 ColorOS 专项稳定性修复（电脑版 v2.0.0 热更新模板通用）：
+1. 修复 Android 14/15 下因 START_STICKY / 录屏旋转重建 VirtualDisplay 触发 SecurityException 导致无障碍显示「此服务出现故障」的问题；
+2. 完整对齐 FGA 前台服务架构（mediaProjection|specialUse + START_NOT_STICKY + 原地 resize/setSurface + MediaProjectionConfig 默认整屏）；
+3. 无障碍服务轻量化解耦 + 主控台三态检测（✓ 已连接 / ✕ 服务故障点我修复 / ! 未开启）；
+4. 新增 OPPO/一加/小米/vivo 一键「应用信息/自启动」「忽略电池优化」「故障修复向导」与崩溃诊断复制横幅；
+5. APK 内 classes.dex 改为非压缩 4 字节对齐打包，双端共用 RSA-2048 签名云端更新源。</pre>
     <p>热更新资产数：9 项 | 清单地址：<a href="./manifest.json">manifest.json</a></p>
-    <a class="btn" href="https://github.com/marikostaggciyo-sys/arknights-prts-feed/releases/latest">下载最新 Windows EXE 客户端</a>
+    <a class="btn" href="https://github.com/marikostaggciyo-sys/arknights-prts-feed/releases/download/v2.0.1/ArknightsPRTS-Mobile-v2.0.1.apk">下载最新安卓免 Root 版 v2.0.1 (APK)</a>
+    <a class="btn" style="background:#0F172A;margin-left:8px;" href="https://github.com/marikostaggciyo-sys/arknights-prts-feed/releases">查看全部 Windows / Android 发布版本</a>
   </div>
 </body>
 </html>

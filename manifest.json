@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "2.0.0",
-    "build": 200,
-    "published_at": "2026-12-27T16:25:26Z",
+    "version": "2.0.1",
+    "build": 201,
+    "published_at": "2026-12-27T16:43:25Z",
     "feed_base_url": "https://marikostaggciyo-sys.github.io/arknights-prts-feed",
-    "changelog": "v2.0.0 双端正式版发布（Windows PC + Android 免 Root 手机版）：\n1. 电脑版 ArknightsPRTS.exe：内置管理员 UAC 清单、Windows 原生高速中文 OCR 全链路自动导航（登录 → 公告 → 主页 → 终端 → 1-7 / CE-6 / LS-6 / 芯片 / 上次作战 / 自定义关卡）；\n2. 手机版 ArknightsPRTS-Mobile-v2.0.0.apk：仿 FGA 免 Root 无障碍点击 + MediaProjection 实时识图 + 亮色中文置顶悬浮条；\n3. 双端默认清完当前体力自动安全停止（不吃药、不碎石），支持 1~10 倍连战；\n4. 双端共用 GitHub Pages + Releases RSA-2048 签名云端更新（模板秒级热更新 + 整包升级）。",
+    "changelog": "v2.0.1 手机端 Android 14/15 与 ColorOS 专项稳定性修复（电脑版 v2.0.0 热更新模板通用）：\n1. 修复 Android 14/15 下因 START_STICKY / 录屏旋转重建 VirtualDisplay 触发 SecurityException 导致无障碍显示「此服务出现故障」的问题；\n2. 完整对齐 FGA 前台服务架构（mediaProjection|specialUse + START_NOT_STICKY + 原地 resize/setSurface + MediaProjectionConfig 默认整屏）；\n3. 无障碍服务轻量化解耦 + 主控台三态检测（✓ 已连接 / ✕ 服务故障点我修复 / ! 未开启）；\n4. 新增 OPPO/一加/小米/vivo 一键「应用信息/自启动」「忽略电池优化」「故障修复向导」与崩溃诊断复制横幅；\n5. APK 内 classes.dex 改为非压缩 4 字节对齐打包，双端共用 RSA-2048 签名云端更新源。",
     "hot_assets": [
       {
         "name": "stage_catalog.json",
@@ -69,11 +69,11 @@
       "size_bytes": 120022619
     },
     "apk_update": {
-      "filename": "ArknightsPRTS-Mobile-v2.0.0.apk",
-      "download_url": "https://github.com/marikostaggciyo-sys/arknights-prts-feed/releases/download/v2.0.0/ArknightsPRTS-Mobile-v2.0.0.apk",
-      "sha256": "c2152c48ec234bd2b995eb64bf17bceac9510ea48046c0f4c4d2bfe502ed58fa",
-      "size_bytes": 214577
+      "filename": "ArknightsPRTS-Mobile-v2.0.1.apk",
+      "download_url": "https://github.com/marikostaggciyo-sys/arknights-prts-feed/releases/download/v2.0.1/ArknightsPRTS-Mobile-v2.0.1.apk",
+      "sha256": "abe4ffb7f33409909ebdb47318371300d1d7adb2e2c943e671dce60d493526d9",
+      "size_bytes": 288305
     }
   },
-  "signature": "NpbRJ22Uy5w6kKF1mVHhxQbOeI4CmmNS8jZHdHH9RLadS6hl/DveWf4TzPk93luu6s8qz0/eKlpcFH1e2LeYBHy+9mBPg+qJQBRxnaHjcG7xd7bTH7alakdsxUEXN+UizlAcHARcBEr/p0eaZzcIXYXZEEO3CxuxgR6VzNQyXYfL0gahltMjb9GGSK5hqV/RxTq2E96v27hb17qNgP5R81DMhoyJ15ha2jHCwNZOqq9jDy9gYYY758a7xFCFGUKdkY0lVjm8luXUkdYl18divNJTzH2BduEKsHeFWbSD/wJ1xxQNFVVqGDciOwfeCAGNz9XE1+mXUaQRLXkXcly3Xg=="
+  "signature": "E8YsIt1nM23isdv4XbV4VUhhw/uLMXpfvf95NPRfcwrCwl2HwTRR/+TgMKP82727PLqNNqT7AN3+rmIq1xeIxBNJfwUM5gmqt8ArCfjYVPQx+o/hqfBqu95yT6JibyO1Iru+ckkmdINEUC24AgsWH9RI3jj80kG8ejJYP3qm6MAhbB8GkKC1GU3Wa/DEHDtb9qB9UjFsMk6pA6Ul/1rTbcreILZGuH2n7iY1uL3B4swO7eD0xujZJ27T8OPi7yOG2KmrZnRY2o0zjK15+/Cl7yJGFQq7MOsK6csf1nXyFld62Zps3cTceJON+8FyAUZcIBzn+TARawBOcZEclj54ZQ=="
 }
